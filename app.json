@@ -5,6 +5,9 @@
       "expo-router"
     ],
     "name": "vn-memory-leak",
-    "slug": "vn-memory-leak"
+    "slug": "vn-memory-leak",
+    "web": {
+      "bundler": "metro"
+    }
   }
 }
