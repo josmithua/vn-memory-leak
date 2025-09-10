@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "plugins": [
+      "expo-router"
+    ],
+    "name": "vn-memory-leak",
+    "slug": "vn-memory-leak"
+  }
+}
